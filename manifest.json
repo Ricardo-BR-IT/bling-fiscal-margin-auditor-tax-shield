@@ -1,0 +1,28 @@
+{
+  "slug": "bling-fiscal-margin-auditor-tax-shield",
+  "name": "Bling Fiscal-Margin Auditor & Tax Shield",
+  "platform": "bling",
+  "niche": "Bling Central de Extensões • FinOps & Fiscal Compliance",
+  "pitch_summary": "Automates the real-time reconciliation of marketplace repasses against Bling NF-e data, identifying tax leakage in NCM/CEST classification and calculating true net margin after Simples Nacional, marketplace fees, and logistics costs. Prevents fiscal penalties by flagging non-compliant tax configurations before the NF-e issuance.",
+  "price_display": "R$ 249,90/mês",
+  "actions": [
+    "audit_ncm_cest_compliance",
+    "reconcile_marketplace_payout_vs_nfe",
+    "calculate_true_net_margin"
+  ],
+  "sample_payload": {
+    "nfe_id": "987654321",
+    "marketplace_fee_percentage": 18.5,
+    "simples_nacional_aliquota": 6.45,
+    "shipping_cost_actual": 22.9,
+    "product_cost_cogs": 45.0,
+    "validate_tax_rules": true
+  },
+  "scopes": [
+    "nfe.read",
+    "nfe.write",
+    "produtos.read",
+    "contatos.read"
+  ],
+  "payment_url": "https://buy.stripe.com/cNidRbdAtf4C2pS33R9N101"
+}
